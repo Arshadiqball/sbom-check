@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "openssl",
+    "libssl",
+    "ca-certificates"
+  ],
+  "used": [
+    "openssl",
+    "ca-certificates"
+  ]
+}
